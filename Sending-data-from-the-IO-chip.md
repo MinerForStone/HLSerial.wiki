@@ -9,7 +9,7 @@
 `void send()` - Send the data buffer to the USB chip
 
 ***
-setupDataBuffer must be called before any data is sent
+setupDataBuffer must be called before any data is written
 
 # Sample code
 
